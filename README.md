@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I%27m%20Lokesh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20%26%20IoT%20Enthusiast&descAlignY=60&descSize=20" width="100%" alt="header" />
+<img src="./assets/header.svg" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D1FF&center=true&vCenter=true&width=650&lines=B.Sc+Electronics+%26+Communication+Systems;Embedded+%26+IoT+Enthusiast;Python+%7C+MicroPython+%7C+C;Proud+Linux+User;Building+things+that+solve+real+problems" alt="Typing animation" /></a>
 
@@ -93,4 +93,4 @@
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
+<img src="./assets/footer.svg" width="100%" alt="footer" />
