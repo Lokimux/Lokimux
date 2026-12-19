@@ -93,4 +93,4 @@
 
 <br>
 
-<img src="./assets/footer.svg" width="100%" alt="footer" />
+
