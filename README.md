@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="header" />
+
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D1FF&center=true&vCenter=true&width=650&lines=B.Sc+Electronics+%26+Communication+Systems;Embedded+%26+IoT+Enthusiast;Python+%7C+MicroPython+%7C+C;Proud+Linux+User;Building+things+that+solve+real+problems" alt="Typing animation" /></a>
 
